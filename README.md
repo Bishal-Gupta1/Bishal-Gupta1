@@ -21,18 +21,20 @@
 
 <!-- ===================== ABOUT ===================== -->
 
+
 ## 👨‍💻 About Me
 
-I'm a software developer passionate about building practical applications and continuously exploring new areas of technology.
+I'm a Software Engineer with a strong foundation in **C#, .NET, SQL, JavaScript, Bash scripting, and Cybersecurity**, driven by a curiosity for understanding how software systems work, evolve, and scale.
 
-- 💻 Working with **C# and .NET**
-- 🤖 Currently exploring **AI Agents and AI Engineering**
-- 🧠 Interested in **Machine Learning and intelligent applications**
-- 📊 Practicing SQL and strengthening problem-solving skills
-- 🔭 Focused on learning by building real-world projects
-- 🌱 Always curious about how things work under the hood
+I enjoy going beyond implementation details to explore the underlying concepts, architectural decisions, design principles, and engineering trade-offs that shape reliable software.
 
-> My philosophy: Learn the fundamentals, build something practical, and keep improving.
+My interests span across **software architecture, system design, backend engineering, databases, algorithms, security, and the broader foundations of computer science**.
+
+I'm also actively expanding my knowledge into **Artificial Intelligence, Machine Learning, and AI Agent development**, exploring how intelligent systems can be designed, built, and integrated into practical applications.
+
+I value a pragmatic, detail-oriented approach to engineering: understand the problem, question assumptions, get the fundamentals right, and build solutions that are maintainable, efficient, and purposeful.
+
+**Always learning. Always building. Always looking beneath the surface.** 🚀
 
 ---
 
