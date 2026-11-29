@@ -1,6 +1,4 @@
-<!-- =============== PROFILE HEADER =============== -->
-
-<p align="center">
+ <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:123C69,100:0077B6&height=230&section=header&text=BISHAL%20GUPTA&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FROM%20ATOMS%20TO%20ALGORITHMS&descSize=17&descAlignY=60&descColor=67E8F9&animation=fadeIn"
     width="100%"
@@ -24,11 +22,8 @@
     <code>QUESTION EVERYTHING</code>
   </strong>
 </p>
-<!-- ============================================== -->
-
 
 ---
-<!-- ===================== ABOUT ME ===================== -->
 
 ## 👨‍💻 About Me
 
@@ -41,29 +36,29 @@
   </thead>
   <tbody>
     <tr>
-      <td valign="top"><b>💻 Technical Foundation</b></td>
+      <td valign="top"><b>Technical Foundation</b></td>
       <td>C#, .NET, SQL, Java, Bash Scripting, and Cybersecurity.</td>
     </tr>
     <tr>
-      <td valign="top"><b>🏗️ Engineering Mindset</b></td>
+      <td valign="top"><b>Engineering Mindset</b></td>
       <td>Understanding how software systems work, evolve, and scale. Exploring architecture, design principles, engineering trade-offs, and system reliability.</td>
     </tr>
     <tr>
-      <td valign="top"><b>🧠 Core Interests</b></td>
+      <td valign="top"><b>Core Interests</b></td>
       <td>Software Architecture, System Design, Backend Engineering, Database Engineering, Algorithms, Cybersecurity, and Computer Science fundamentals.</td>
     </tr>
     <tr>
-      <td valign="top"><b>🤖 Emerging Technology Intrests</b></td>
+      <td valign="top"><b>Emerging Technology Intrests</b></td>
       <td>Artificial Intelligence, Machine Learning, Generative AI, and AI Agents.</td>
     </tr>
     <tr>
-      <td valign="top"><b>⚙️ Engineering Philosophy</b></td>
+      <td valign="top"><b>Engineering Philosophy</b></td>
       <td>Understand the problem. Question assumptions. Master the fundamentals. Pragmatic approach. Build maintainable, efficient, purposeful solutions.</td>
     </tr>
   </tbody>
 </table>
 
-<!-- ===================== TECHNOLOGY STACK ===================== -->
+---
 
 ## 🛠️ Technologies & Tools
 
@@ -99,9 +94,7 @@
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
-
-## 🚀 Featured Projects
+## Projects
 
 ### 📊 FileType Identifier
 
@@ -109,7 +102,7 @@ GUI-based system with a searchable database of 5000+ file extensions and detaile
 
 [![SQL 50 Repository](https://img.shields.io/badge/View_Repository-FileType_Identifier-1F6FEB?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/FileType_Identifier)
 
-### 🛢️ LeetCode SQL 50
+### 🛢️ LeetCode - SQL 50
 
 Solutions to LeetCode's Top SQL 50 study plan, organized by topic.
 
@@ -121,7 +114,7 @@ A collection of solutions exploring statistics, probability, and mathematical pr
 
 [![Statistics Repository](https://img.shields.io/badge/View_Repository-10_Days_of_Statistics-238636?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/Hackerrank-10DaysOfStatistics-Solutions)
 
-### 🧩 HackerRank - Regexpractice solutions
+### 🕸️ HackerRank - Regexpractice solutions
 
 A collection of solutions for HackerRank-RegexPractice-Solutions
 
@@ -129,18 +122,18 @@ A collection of solutions for HackerRank-RegexPractice-Solutions
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
-
 ## 📈 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bishal-Gupta1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bishal-Gupta1&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bishal-Gupta1&show_icons=true&theme=prussian&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bishal-Gupta1&layout=compact&theme=prussian&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bishal-Gupta1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bishal-Gupta1&theme=prussian&hide_border=true" />
 </p>
+
+---
 
 ## 🧩 Coding & Problem Solving
 
