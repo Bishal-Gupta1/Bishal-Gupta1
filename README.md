@@ -15,7 +15,7 @@
 
 <p align="center">
   <strong>
-    <code>⌘ THINK DEEPLY</code>
+    <code>⌘ THINK FROM FIRST PRINCIPLES</code>
     &nbsp; ◆ &nbsp;
     <code>BUILD INTENTIONALLY</code>
     &nbsp; ◆ &nbsp;
@@ -65,7 +65,7 @@
 ### 💻 Languages, Frameworks & Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,visualstudio,git,github,bash,azure,regex&theme=dark&perline=5" alt="Languages and development tools" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,visualstudio,git,github,postman,bash,azure,regex&theme=dark&perline=5" alt="Languages and development tools" />
 </p>
 
 ### 🗄️ Databases
