@@ -34,9 +34,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1100&color=79C0FF&center=true&vCenter=true&width=800&height=55&lines=I+don't+just+write+code%3B+I+question+the+design.;Understanding+the+why+behind+the+how.;From+abstract+concepts+to+practical+engineering.;Deconstructing+complexity.+Designing+clarity.;Thinking+in+systems%2C+building+with+purpose.;Exploring+the+intersection+of+software+and+intelligence." alt="Engineering philosophy animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1100&color=79C0FF&center=true&vCenter=true&width=850&height=55&lines=I+see+systems%2C+not+just+components.;Every+abstraction+hides+a+deeper+story.;Good+architecture+begins+with+good+questions.;Elegance+in+design.+Precision+in+execution.;Break+down+complexity.+Understand+the+fundamentals.;Ideas+are+easy.+Engineering+them+is+the+art.;First+principles+over+assumptions.;Where+software+engineering+meets+intelligence." alt="Engineering mindset animation"/>
 </p>
-
 
 <p align="center">
   <code>⌘ THINK DEEPLY</code>
