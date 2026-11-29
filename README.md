@@ -47,7 +47,7 @@ I value a pragmatic, detail-oriented approach to engineering: understand the pro
 
 ## 🧠 Areas of Interest
 
-`Software Architecture` · `System Design` · `Backend Engineering` .  `Artificial Intelligence` · `Machine Learning` · `AI Agents`  
+`Software Architecture` · `System Design` · `Backend Engineering` . `Artificial Intelligence` · `Machine Learning` · `AI Agents`  
 `Database Engineering` · `Algorithms` · `Cybersecurity`
 
 ---
@@ -60,7 +60,7 @@ I value a pragmatic, detail-oriented approach to engineering: understand the pro
 ### 💻 Languages, Frameworks & Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,python,visualstudio,git,github,bash,azure,regex&theme=dark&perline=5" alt="Languages and development tools" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,visualstudio,git,github,bash,azure,regex&theme=dark&perline=5" alt="Languages and development tools" />
 </p>
 
 ### 🗄️ Databases
@@ -83,10 +83,9 @@ I value a pragmatic, detail-oriented approach to engineering: understand the pro
 <p align="center">
   <img src="https://img.shields.io/badge/DotLiquid-6C5CE7?style=for-the-badge" alt="DotLiquid" />
   <img src="https://img.shields.io/badge/Regular_Expressions-3178C6?style=for-the-badge" alt="Regular Expressions" />
-  <img src="https://img.shields.io/badge/AI_%26_ML-8A2BE2?style=for-the-badge" alt="Artificial Intelligence and Machine Learning" />
+  <img src="https://img.shields.io/badge/AI_%26_ML-8A2BE2?style=for-the-badge" alt="AI/ML" />
   <img src="https://img.shields.io/badge/AI_Agents-1F6FEB?style=for-the-badge" alt="AI Agents" />
 </p>
-
 
 ---
 
@@ -94,17 +93,29 @@ I value a pragmatic, detail-oriented approach to engineering: understand the pro
 
 ## 🚀 Featured Projects
 
-### 📊 LeetCode SQL 50
+### 📊 FileType Identifier
+
+GUI-based system with a searchable database of 5000+ file extensions and detailed information about each file type.
+
+[![SQL 50 Repository](https://img.shields.io/badge/View_Repository-FileType_Identifier-1F6FEB?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/FileType_Identifier)
+
+### 🛢️ LeetCode SQL 50
 
 Solutions to LeetCode's Top SQL 50 study plan, organized by topic.
 
-[![SQL Repository](https://img.shields.io/badge/View_Repository-LeetCode_SQL_50-1F6FEB?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/LeetCode_SQL50)
+[![SQL 50 Repository](https://img.shields.io/badge/View_Repository-LeetCode_SQL_50-1F6FEB?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/LeetCode_SQL50)
 
 ### 📈 HackerRank - 10 Days of Statistics
 
-A collection of solutions exploring statistics, probability and mathematical problem-solving.
+A collection of solutions exploring statistics, probability, and mathematical problem-solving.
 
 [![Statistics Repository](https://img.shields.io/badge/View_Repository-10_Days_of_Statistics-238636?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/Hackerrank-10DaysOfStatistics-Solutions)
+
+### 🧩 HackerRank - Regexpractice solutions
+
+A collection of solutions for HackerRank-RegexPractice-Solutions
+
+[![Hackerrank-RegexPractice-Solutions](https://img.shields.io/badge/View_Repository-Hackerrank_RegexPractice_Solutions-238636?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/Hackerrank-RegexPractice-Solutions)
 
 ---
 
