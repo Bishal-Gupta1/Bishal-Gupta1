@@ -26,32 +26,42 @@
 </p>
 <!-- ============================================== -->
 
+
 ---
 <!-- ===================== ABOUT ME ===================== -->
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with a strong foundation in **C#, .NET, SQL, Java, Bash scripting, and Cybersecurity**, driven by a curiosity for understanding how software systems work, evolve, and scale.
-
-I enjoy going beyond implementation details to explore the underlying concepts, architectural decisions, design principles, and engineering trade-offs that shape reliable software.
-
-My interests span across **software architecture, system design, backend engineering, databases, algorithms, cyber security, and the broader foundations of computer science**.
-
-I value a pragmatic, detail-oriented approach to engineering: understand the problem, question assumptions, get the fundamentals right, and build solutions that are maintainable, efficient, and purposeful.
-
-
-<h2 align="center">
-  <font color="#58A6FF">Curious by nature. Analytical by instinct.Pragmatic by design.</font>
-</h2>
-
-
-## 🧠 Areas of Interest
-
-`Software Architecture` · `System Design` · `Backend Engineering` . `Artificial Intelligence` · `Machine Learning` · `AI Agents`  
-`Database Engineering` · `Algorithms` · `Cybersecurity`
-
----
-
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="26%">FOCUS</th>
+      <th align="left">DESCRIPTION</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top"><b>💻 Technical Foundation</b></td>
+      <td>C#, .NET, SQL, Java, Bash Scripting, and Cybersecurity.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>🏗️ Engineering Mindset</b></td>
+      <td>Understanding how software systems work, evolve, and scale. Exploring architecture, design principles, engineering trade-offs, and system reliability.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>🧠 Core Interests</b></td>
+      <td>Software Architecture, System Design, Backend Engineering, Database Engineering, Algorithms, Cybersecurity, and Computer Science fundamentals.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>🤖 Emerging Technology Intrests</b></td>
+      <td>Artificial Intelligence, Machine Learning, Generative AI, and AI Agents.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>⚙️ Engineering Philosophy</b></td>
+      <td>Understand the problem. Question assumptions. Master the fundamentals. Pragmatic approach. Build maintainable, efficient, purposeful solutions.</td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== TECHNOLOGY STACK ===================== -->
 
