@@ -1,64 +1,40 @@
-﻿
-<!-- ===================== HEADER ===================== -->
-
-
-<!-- =============== IDENTITY HEADER =============== -->
-
-<h1 align="center">
-  𝑩𝑰𝑺𝑯𝑨𝑳 𝑮𝑼𝑷𝑻𝑨
-</h1>
-
-<h3 align="center">
-  ⌈ ENGINEERING MINDS. BUILDING SYSTEMS. ⌋
-</h3>
+<!-- =============== PROFILE HEADER =============== -->
 
 <p align="center">
-  <samp>
-    SOFTWARE ENGINEERING &nbsp; ◆ &nbsp;
-    SYSTEMS THINKING &nbsp; ◆ &nbsp;
-    INTELLIGENT TECHNOLOGY
-  </samp>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:123C69,100:0077B6&height=230&section=header&text=BISHAL%20GUPTA&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FROM%20ATOMS%20TO%20ALGORITHMS&descSize=17&descAlignY=60&descColor=67E8F9&animation=fadeIn"
+    width="100%"
+    alt="Bishal Gupta profile banner"
+  />
 </p>
 
-<br/>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=850&height=55&lines=I+see+systems%2C+not+just+components.;Every+abstraction+hides+a+deeper+story.;Good+architecture+begins+with+good+questions.;Elegance+in+design.+Precision+in+execution.;Break+down+complexity.+Understand+the+fundamentals.;Ideas+are+easy.+Engineering+them+is+the+art.;First+principles+over+assumptions.;Where+software+engineering+meets+intelligence."
+    alt="Engineering mindset animation"
+  />
+</p>
 
 <p align="center">
   <strong>
-    Beyond the Code. Into the Architecture.
+    <code>⌘ THINK DEEPLY</code>
+    &nbsp; ◆ &nbsp;
+    <code>BUILD INTENTIONALLY</code>
+    &nbsp; ◆ &nbsp;
+    <code>QUESTION EVERYTHING</code>
   </strong>
-  <br/>
-  <em>
-    Curious by nature. Analytical by instinct.
-    Pragmatic by design.
-  </em>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1100&color=79C0FF&center=true&vCenter=true&width=850&height=55&lines=I+see+systems%2C+not+just+components.;Every+abstraction+hides+a+deeper+story.;Good+architecture+begins+with+good+questions.;Elegance+in+design.+Precision+in+execution.;Break+down+complexity.+Understand+the+fundamentals.;Ideas+are+easy.+Engineering+them+is+the+art.;First+principles+over+assumptions.;Where+software+engineering+meets+intelligence." alt="Engineering mindset animation"/>
+  <img
+    src="https://komarev.com/ghpvc/?username=Bishal-Gupta1&label=EXPLORERS+VISITED&color=00A6FB&style=for-the-badge"
+    alt="Profile visitors"
+  />
 </p>
 
-<p align="center">
-  <code>⌘ THINK DEEPLY</code>
-  &nbsp; ◆ &nbsp;
-  <code>BUILD INTENTIONALLY</code>
-  &nbsp; ◆ &nbsp;
-  <code>QUESTION EVERYTHING</code>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Bishal-Gupta1">
-    <img src="https://komarev.com/ghpvc/?username=Bishal-Gupta1&label=EXPLORERS+VISITED&color=1F6FEB&style=for-the-badge" alt="Profile visitors"/>
-  </a>
-</p>
-
-<!-- =============================================== -->
-
+<!-- ============================================== -->
 
 ---
-
-<!-- ===================== ABOUT ===================== -->
-
-
 ## 👨‍💻 About Me
 
 I'm a Software Engineer with a strong foundation in **C#, .NET, SQL, Java, Bash scripting, and Cybersecurity**, driven by a curiosity for understanding how software systems work, evolve, and scale.
@@ -71,7 +47,10 @@ I'm also actively expanding my knowledge into **Artificial Intelligence, Machine
 
 I value a pragmatic, detail-oriented approach to engineering: understand the problem, question assumptions, get the fundamentals right, and build solutions that are maintainable, efficient, and purposeful.
 
-**Always learning. Always building. Always looking beneath the surface.** 🚀
+
+<h2 align="center">
+  <font color="#58A6FF">Curious by nature. Analytical by instinct.Pragmatic by design.</font>
+</h2>
 
 ---
 
