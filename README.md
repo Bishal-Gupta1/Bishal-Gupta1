@@ -1,21 +1,59 @@
 ﻿
 <!-- ===================== HEADER ===================== -->
 
-<h1 align="center">Hey there, I'm Bishal Gupta 👋</h1>
+
+<!-- =============== IDENTITY HEADER =============== -->
+
+<h1 align="center">
+  𝑩𝑰𝑺𝑯𝑨𝑳 𝑮𝑼𝑷𝑻𝑨
+</h1>
 
 <h3 align="center">
-  Software Developer | C# & .NET | Exploring AI Engineering
+  ⌈ ENGINEERING MINDS. BUILDING SYSTEMS. ⌋
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=50&lines=Building+with+C%23+%26+.NET;Exploring+AI+Agents;Learning+Machine+Learning;Turning+ideas+into+code" alt="Typing SVG" />
+  <samp>
+    SOFTWARE ENGINEERING &nbsp; ◆ &nbsp;
+    SYSTEMS THINKING &nbsp; ◆ &nbsp;
+    INTELLIGENT TECHNOLOGY
+  </samp>
+</p>
+
+<br/>
+
+<p align="center">
+  <strong>
+    Beyond the Code. Into the Architecture.
+  </strong>
+  <br/>
+  <em>
+    Curious by nature. Analytical by instinct.
+    Pragmatic by design.
+  </em>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1100&color=79C0FF&center=true&vCenter=true&width=800&height=55&lines=I+don't+just+write+code%3B+I+question+the+design.;Understanding+the+why+behind+the+how.;From+abstract+concepts+to+practical+engineering.;Deconstructing+complexity.+Designing+clarity.;Thinking+in+systems%2C+building+with+purpose.;Exploring+the+intersection+of+software+and+intelligence." alt="Engineering philosophy animation"/>
+</p>
+
+
+<p align="center">
+  <code>⌘ THINK DEEPLY</code>
+  &nbsp; ◆ &nbsp;
+  <code>BUILD INTENTIONALLY</code>
+  &nbsp; ◆ &nbsp;
+  <code>QUESTION EVERYTHING</code>
 </p>
 
 <p align="center">
   <a href="https://github.com/Bishal-Gupta1">
-    <img src="https://komarev.com/ghpvc/?username=Bishal-Gupta1&label=PROFILE+VIEWS&color=1F6FEB&style=for-the-badge" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=Bishal-Gupta1&label=EXPLORERS+VISITED&color=1F6FEB&style=for-the-badge" alt="Profile visitors"/>
   </a>
 </p>
+
+<!-- =============================================== -->
+
 
 ---
 
@@ -24,7 +62,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with a strong foundation in **C#, .NET, SQL, JavaScript, Bash scripting, and Cybersecurity**, driven by a curiosity for understanding how software systems work, evolve, and scale.
+I'm a Software Engineer with a strong foundation in **C#, .NET, SQL, Java, Bash scripting, and Cybersecurity**, driven by a curiosity for understanding how software systems work, evolve, and scale.
 
 I enjoy going beyond implementation details to explore the underlying concepts, architectural decisions, design principles, and engineering trade-offs that shape reliable software.
 
