@@ -24,26 +24,18 @@
     <code>QUESTION EVERYTHING</code>
   </strong>
 </p>
-
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=Bishal-Gupta1&label=EXPLORERS+VISITED&color=00A6FB&style=for-the-badge"
-    alt="Profile visitors"
-  />
-</p>
-
 <!-- ============================================== -->
 
 ---
+<!-- ===================== ABOUT ME ===================== -->
+
 ## 👨‍💻 About Me
 
 I'm a Software Engineer with a strong foundation in **C#, .NET, SQL, Java, Bash scripting, and Cybersecurity**, driven by a curiosity for understanding how software systems work, evolve, and scale.
 
 I enjoy going beyond implementation details to explore the underlying concepts, architectural decisions, design principles, and engineering trade-offs that shape reliable software.
 
-My interests span across **software architecture, system design, backend engineering, databases, algorithms, security, and the broader foundations of computer science**.
-
-I'm also actively expanding my knowledge into **Artificial Intelligence, Machine Learning, and AI Agent development**, exploring how intelligent systems can be designed, built, and integrated into practical applications.
+My interests span across **software architecture, system design, backend engineering, databases, algorithms, cyber security, and the broader foundations of computer science**.
 
 I value a pragmatic, detail-oriented approach to engineering: understand the problem, question assumptions, get the fundamentals right, and build solutions that are maintainable, efficient, and purposeful.
 
@@ -52,21 +44,49 @@ I value a pragmatic, detail-oriented approach to engineering: understand the pro
   <font color="#58A6FF">Curious by nature. Analytical by instinct.Pragmatic by design.</font>
 </h2>
 
+
+## 🧠 Areas of Interest
+
+`Software Architecture` · `System Design` · `Backend Engineering` .  `Artificial Intelligence` · `Machine Learning` · `AI Agents`  
+`Database Engineering` · `Algorithms` · `Cybersecurity`
+
 ---
 
-<!-- ===================== TECH STACK ===================== -->
+
+<!-- ===================== TECHNOLOGY STACK ===================== -->
 
 ## 🛠️ Technologies & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git,github,python,sqlite&theme=dark" alt="Technology stack" />
-</p>
+### 💻 Languages, Frameworks & Development
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/AI%20%26%20ML-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="AI and ML" />
-  <img src="https://img.shields.io/badge/AI%20Agents-1F6FEB?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agents" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,python,visualstudio,git,github,bash,azure,regex&theme=dark&perline=5" alt="Languages and development tools" />
 </p>
+
+### 🗄️ Databases
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Database" />
+</p>
+
+### ☁️ Cloud, Automation & Integration
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/Azure_Logic_Apps-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Logic Apps" />
+  <img src="https://img.shields.io/badge/Shell_Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell Scripting" />
+</p>
+
+### ⚙️ Libraries, Concepts & Emerging Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DotLiquid-6C5CE7?style=for-the-badge" alt="DotLiquid" />
+  <img src="https://img.shields.io/badge/Regular_Expressions-3178C6?style=for-the-badge" alt="Regular Expressions" />
+  <img src="https://img.shields.io/badge/AI_%26_ML-8A2BE2?style=for-the-badge" alt="Artificial Intelligence and Machine Learning" />
+  <img src="https://img.shields.io/badge/AI_Agents-1F6FEB?style=for-the-badge" alt="AI Agents" />
+</p>
+
 
 ---
 
@@ -101,32 +121,30 @@ A collection of solutions exploring statistics, probability and mathematical pro
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bishal-Gupta1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
----
-
-<!-- ===================== CONTRIBUTION SNAKE ===================== -->
-
-## 🐍 Contribution Activity
+## 🧩 Coding & Problem Solving
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bishal-Gupta1/Bishal-Gupta1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bishal-Gupta1/Bishal-Gupta1/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Bishal-Gupta1/Bishal-Gupta1/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <a href="https://leetcode.com/u/Bishal0111/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/bishalgupta7">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Solving problems. Strengthening fundamentals. Improving every day.</i>
 </p>
 
 ---
 
-<!-- ===================== FOOTER ===================== -->
-
-<h3 align="center">Thanks for visiting! 🚀</h3>
+## 🌐 Connect With Me
 
 <p align="center">
-  <i>Learn. Build. Experiment. Repeat.</i>
-</p>
-
-<p align="center">
+  <a href="https://www.linkedin.com/in/bishal-gupta-84840a122/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/Bishal-Gupta1">
-    <img src="https://img.shields.io/badge/GitHub-Bishal--Gupta1-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
