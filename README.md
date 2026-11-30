@@ -1,15 +1,4 @@
 <p align="center">
-  <a href="https://github.com/Bishal-Gupta1">
-    <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bishal-Gupta1&theme=github-compact&hide_border=true"
-      alt="GitHub Activity Graph"
-      width="100%"
-    />
-  </a>
-</p>
-
-
-<p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:123C69,100:0077B6&height=230&section=header&text=BISHAL%20GUPTA&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FROM%20ATOMS%20TO%20ALGORITHMS&descSize=17&descAlignY=60&descColor=67E8F9&animation=fadeIn"
     width="100%"
@@ -175,6 +164,16 @@ A collection of solutions for HackerRank-RegexPractice-Solutions
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bishal-Gupta1&theme=prussian&hide_border=true" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Bishal-Gupta1">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bishal-Gupta1&theme=github-compact&hide_border=true"
+      alt="GitHub Activity Graph"
+      width="100%"
+    />
+  </a>
 </p>
 
 ---
