@@ -127,7 +127,7 @@
 
 ---
 
-## Projects
+## Repos
 
 ### 📊 FileType Identifier
 
@@ -156,14 +156,18 @@ A collection of solutions for HackerRank-RegexPractice-Solutions
 ---
 
 ## 📈 GitHub Statistics
-<p align="center">
-  <img
-    src="./assets/contrib-3d.svg"
-    alt="GitHub Contribution Radar"
-    width="90%"
-  />
-</p>
+<picture>
+  <p align="center">
+    <img
+      src="./assets/contrib-3d.svg"
+      alt="GitHub Contribution Radar"
+      width="80%"
+    />
+  </p>
+</picture>
+
 <br></br>
+
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bishal-Gupta1&show_icons=true&theme=prussian&hide_border=true&rank_icon=github" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bishal-Gupta1&layout=compact&theme=prussian&hide_border=true" />
