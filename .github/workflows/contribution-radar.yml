@@ -16,17 +16,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: saeedata/github-contributions-svg@v1
+      - name: Generate contribution graph
+        uses: saeedata/github-contributions-svg@v1
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: Bishal-Gupta1
 
-      - name: Commit generated graph
+      - name: Commit generated SVG
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/contrib-3d.svg
+          git add assets/
           git diff --cached --quiet || (
-            git commit -m "Update contribution graph"
+            git commit -m "Update contribution radar"
             git push
           )
