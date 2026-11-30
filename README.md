@@ -15,7 +15,8 @@
 
 <p align="center">
   <strong>
-    <code>⌘ THINK FROM FIRST PRINCIPLES</code>
+    &nbsp; ◆ &nbsp;
+    <code>THINK FROM FIRST PRINCIPLES</code>
     &nbsp; ◆ &nbsp;
     <code>BUILD INTENTIONALLY</code>
     &nbsp; ◆ &nbsp;
@@ -37,7 +38,7 @@
   <tbody>
     <tr>
       <td valign="top"><b>Technical Foundation</b></td>
-      <td>C#, .NET, SQL, Java, Bash Scripting, and Cybersecurity.</td>
+      <td>C#, .NET, SQL, Java, Bash Scripting, and Cybersecurity</td>
     </tr>
     <tr>
       <td valign="top"><b>Engineering Mindset</b></td>
