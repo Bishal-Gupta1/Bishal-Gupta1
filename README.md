@@ -97,51 +97,18 @@
   </a>
 </p>
 
-### ☁️ Cloud, Automation & Integration
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-  <img src="https://img.shields.io/badge/Azure_Logic_Apps-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Logic Apps" />
-  <img src="https://img.shields.io/badge/Shell_Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell Scripting" />
-</p>
-
-### ⚙️ Libraries, Concepts & Emerging Technologies
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DotLiquid-6C5CE7?style=for-the-badge" alt="DotLiquid" />
-  <img src="https://img.shields.io/badge/Regular_Expressions-3178C6?style=for-the-badge" alt="Regular Expressions" />
-  <img src="https://img.shields.io/badge/AI_%26_ML-8A2BE2?style=for-the-badge" alt="AI/ML" />
-  <img src="https://img.shields.io/badge/AI_Agents-1F6FEB?style=for-the-badge" alt="AI Agents" />
-</p>
-
 ---
 
-## Repos
+## Codeworks
 
-### 📊 FileType Identifier
-
-GUI-based system with a searchable database of 5000+ file extensions and detailed information about each file type.
-
-[![SQL 50 Repository](https://img.shields.io/badge/View_Repository-FileType_Identifier-1F6FEB?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/FileType_Identifier)
-
-### 🛢️ LeetCode - SQL 50
-
-Solutions to LeetCode's Top SQL 50 study plan, organized by topic.
-
-[![SQL 50 Repository](https://img.shields.io/badge/View_Repository-LeetCode_SQL_50-1F6FEB?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/LeetCode_SQL50)
-
-### 📈 HackerRank - 10 Days of Statistics
-
-A collection of solutions exploring statistics, probability, and mathematical problem-solving.
-
-[![Statistics Repository](https://img.shields.io/badge/View_Repository-10_Days_of_Statistics-238636?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/Hackerrank-10DaysOfStatistics-Solutions)
-
-### 🕸️ HackerRank - Regexpractice solutions
-
-A collection of solutions for HackerRank-RegexPractice-Solutions
-
-[![Hackerrank-RegexPractice-Solutions](https://img.shields.io/badge/View_Repository-Hackerrank_RegexPractice_Solutions-238636?style=for-the-badge&logo=github)](https://github.com/Bishal-Gupta1/Hackerrank-RegexPractice-Solutions)
-
+| Repository | Description |
+|---|---|
+| [FileType_Identifier](https://github.com/Bishal-Gupta1/FileType_Identifier) | GUI-based application featuring a searchable database of 5,000+ file extensions, providing detailed information about file types and their associated properties. |
+| [Memory Game](https://github.com/Bishal-Gupta1/Memory_Game) | CUI Based Memory Game, built in C++ |
+| [LeetCode_SQL50](https://github.com/Bishal-Gupta1/LeetCode_SQL50) | Solutions to LeetCode's Top SQL 50 study plan, organized by topic for structured SQL practice and reference. |
+| [Hackerrank-10DaysOfStatistics-Solutions](https://github.com/Bishal-Gupta1/Hackerrank-10DaysOfStatistics-Solutions) | A collection of HackerRank solutions covering statistics, probability, and mathematical problem-solving across the 10 Days of Statistics challenge. |
+| [Hackerrank-RegexPractice-Solutions](https://github.com/Bishal-Gupta1/Hackerrank-RegexPractice-Solutions) | A collection of solutions to HackerRank's Regex Practice challenges, demonstrating regular expression patterns and text-processing techniques. |
+| [Hackerrank-SQL](https://github.com/Bishal-Gupta1/HackerRank_SQL) | A collection of personal projects, coding exercises, and technical explorations across various programming languages, frameworks, and technologies. |
 ---
 
 ## 📈 GitHub Statistics
