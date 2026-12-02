@@ -108,7 +108,7 @@
 | [LeetCode_SQL50](https://github.com/Bishal-Gupta1/LeetCode_SQL50) | Solutions to LeetCode's Top SQL 50 study plan, organized by topic for structured SQL practice and reference. |
 | [Hackerrank-10DaysOfStatistics-Solutions](https://github.com/Bishal-Gupta1/Hackerrank-10DaysOfStatistics-Solutions) | A collection of HackerRank solutions covering statistics, probability, and mathematical problem-solving across the 10 Days of Statistics challenge. |
 | [Hackerrank-RegexPractice-Solutions](https://github.com/Bishal-Gupta1/Hackerrank-RegexPractice-Solutions) | A collection of solutions to HackerRank's Regex Practice challenges, demonstrating regular expression patterns and text-processing techniques. |
-| [Hackerrank-SQL](https://github.com/Bishal-Gupta1/HackerRank_SQL) | A collection of personal projects, coding exercises, and technical explorations across various programming languages, frameworks, and technologies. |
+| [Hackerrank-SQL](https://github.com/Bishal-Gupta1/HackerRank_SQL) |Solutions to HackerRank's SQL study plan, organized by topic for structured SQL practice and reference. |
 ---
 
 ## 📈 GitHub Statistics
