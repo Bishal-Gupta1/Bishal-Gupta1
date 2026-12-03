@@ -124,10 +124,6 @@
 
 <br></br>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bishal-Gupta1&show_icons=true&theme=prussian&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bishal-Gupta1&layout=compact&theme=prussian&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bishal-Gupta1&theme=prussian&hide_border=true" />
