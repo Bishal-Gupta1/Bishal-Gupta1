@@ -126,6 +126,11 @@
 
 
 <p align="center">
+  <img height="170" src="./profile/stats.svg" />
+  <img height="170" src="./profile/top-langs.svg" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bishal-Gupta1&theme=prussian&hide_border=true" />
 </p>
 
